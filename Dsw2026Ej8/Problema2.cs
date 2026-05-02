@@ -14,7 +14,6 @@ namespace Dsw2026Ej8
                 CodProducto = prdocutCode,
                 DescProducto = productDescription,
                 Cantidad = quantity,
-                PrecioUnitario = unitPrice,
                 Total = total
             };
 
